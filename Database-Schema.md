@@ -1,1 +1,1 @@
-![](./frontend/public/DatabaseSchema.jpg)
+![](/frontend/public/LandingPage.jpg)
