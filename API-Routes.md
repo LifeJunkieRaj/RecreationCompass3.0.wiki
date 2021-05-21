@@ -9,7 +9,6 @@ User authorization
 
 ## Users
 * ``` POST /api/users``` - signup/create new user
-* ``` GET /api/users/:id/baps``` - get beaches and parks
 
 ## HomePage
 * ```GET /api/baps``` - get all beaches and parks
@@ -17,4 +16,4 @@ User authorization
 * ```POST /api/baps``` - create a new beach and/or park
 * ```PUT /api/baps/:id``` - edit beach and/or park
 * ```DELETE /api/baps/:id``` - delete a beach and/or park(including comments and ratings)
-* ```POST /api/baps/:id/comment``` - create a new comment on a beach and/or park
+* ```POST /api/baps/:id/addReview``` - create a new comment on a beach and/or park
