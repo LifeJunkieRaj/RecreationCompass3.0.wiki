@@ -1,1 +1,1 @@
-<img src="./frontend/public/DatabaseSchema.jpg"/>
+![](./frontend/public/DatabaseSchema.jpg)
