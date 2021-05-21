@@ -1,6 +1,3 @@
-## Index
-* ```GET /``` - populate all instruments
-
 ## Sessions
 User authorization
 * ```GET /api/session``` - get/restore current session
