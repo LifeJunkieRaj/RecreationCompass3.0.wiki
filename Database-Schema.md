@@ -1,1 +1,1 @@
-![](/frontend/public/LandingPage.jpg)
+![](https://github.com/LifeJunkieRaj/RecreationCompass3.0/blob/main/frontend/public/DatabaseSchema.jpg?raw=true)
